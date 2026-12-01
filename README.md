@@ -4,7 +4,7 @@
 
 <img src="assets/banner.svg" alt="Pepe-tf" width="100%" />
 
-**a developer from somewhere on earth** ✨
+**a developer from somewhere on earth** ❄
 
 ![Followers](https://img.shields.io/github/followers/Pepe-tf?style=for-the-badge&labelColor=1a1b27&color=7aa2f7)
 ![Stars](https://img.shields.io/badge/starred-10-bb9af7?style=for-the-badge&labelColor=1a1b27)
@@ -112,7 +112,7 @@ The plugin nobody sees but everything depends on. The backbone of our SMP server
 
 <div align="center">
 
-<!-- Last updated on Fri Oct 23 2026 12:07:55 GMT+0000 (Coordinated Universal Time) ;-;-->
-<sub>last updated 23rd October 2026 using magic</sub>
+<!-- Last updated on Tue Dec 01 2026 03:04:19 GMT+0000 (Coordinated Universal Time) ;-;-->
+<sub>last updated 1st December 2026 using magic</sub>
 
 </div>
